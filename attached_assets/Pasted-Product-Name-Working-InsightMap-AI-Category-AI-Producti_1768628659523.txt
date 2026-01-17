@@ -1,0 +1,424 @@
+Product Name (Working): InsightMap AI
+
+Category: AI Productivity / Decision Intelligence
+Platforms: Mobile (iOS, Android) – MVP
+Phase 2: Web App
+Target Users:
+
+Business professionals
+
+Product & project managers
+
+Consultants
+
+Startup founders
+
+Corporate teams
+
+MBA / strategy students
+
+1. Problem Statement
+
+Meetings, calls, and presentations generate critical business knowledge, but this information is:
+
+Unstructured and verbal
+
+Lost in long transcripts
+
+Poorly converted into decisions
+
+Difficult to reuse across teams
+
+Existing tools focus on recording and summarizing, but stop short of reasoning, structuring, and decision support.
+
+Businesses do not need more notes.
+They need clarity, structure, and decisions.
+
+2. Product Vision
+
+InsightMap AI transforms audio or video content into:
+
+Accurate transcripts
+
+Purpose-driven summaries
+
+Visual decision-making frameworks
+
+From conversation → insight → decision → action.
+
+This is not a note-taking app.
+It is a decision intelligence system.
+
+3. Core Value Proposition
+
+Turn meetings into clear decisions
+
+Convert speech into business frameworks
+
+Enable faster alignment and execution
+
+Key Differentiator:
+Structured reasoning and visual decision tools built directly on top of audio/video understanding.
+
+4. Primary Use Cases
+UC1: Live Business Meeting
+
+User records a meeting live
+
+App transcribes in real time
+
+Generates summaries and diagrams automatically
+
+UC2: Upload Audio / Video
+
+Upload recorded calls, lectures, interviews, webinars
+
+Async processing
+
+Outputs summaries + visual insights
+
+UC3: Decision Review & Strategy
+
+User selects a framework:
+
+Root cause
+
+Strategy
+
+Execution
+
+App restructures the same content into different lenses
+
+5. Functional Requirements
+5.1 Audio & Video Input
+
+Sources:
+
+Live microphone
+
+System audio
+
+Uploaded files
+
+Formats:
+
+MP3, WAV, M4A, MP4
+
+5.2 Speech-to-Text (Transcription)
+
+High-accuracy transcription
+
+Speaker identification
+
+Timestamped segments
+
+Multi-language support (Phase 2)
+
+6. Summarization Engine (Core Feature)
+
+Summarization is a first-class feature, not an afterthought.
+
+6.1 Summary Types
+6.1.1 Executive Summary (Default)
+
+5–7 bullets
+
+Outcomes, decisions, risks
+
+Stakeholder-ready
+
+6.1.2 Action-Oriented Summary
+
+Tasks
+
+Owners (if detected)
+
+Deadlines
+
+Open questions
+
+6.1.3 Problem-Focused Summary
+
+Key issues
+
+Root causes (suspected)
+
+Constraints and blockers
+
+6.1.4 Timeline / Narrative Summary
+
+Chronological flow
+
+Topic transitions
+
+Decision points
+
+6.1.5 Custom Prompt Summary (Pro)
+
+User-defined prompts, e.g.:
+
+“Summarize for board review”
+
+“Highlight technical risks”
+
+“Summarize disagreements only”
+
+6.2 Summary Capabilities
+
+Auto-generated post-transcription
+
+Editable by user
+
+Multiple lengths:
+
+Ultra-short
+
+Standard
+
+Detailed
+
+Each summary bullet links back to transcript timestamps
+
+7. Semantic Understanding Engine
+
+The system extracts structured meaning beyond summarization:
+
+Topics
+
+Problems
+
+Causes
+
+Risks
+
+Decisions
+
+Action items
+
+Open questions
+
+This layer powers all downstream diagrams.
+
+8. Visual Decision Framework Generator
+8.1 Supported Frameworks (MVP)
+1. Mind Map
+
+Central theme
+
+Branches and sub-branches
+
+2. Fishbone (Ishikawa) Diagram
+
+Problem statement
+
+Cause categories:
+
+People
+
+Process
+
+Technology
+
+Policy
+
+Environment
+
+Cost
+
+3. Action Map
+
+Tasks
+
+Dependencies
+
+Ownership
+
+Priority
+
+8.2 Phase 2 Frameworks
+
+SWOT Analysis
+
+Decision Trees
+
+Risk Matrix
+
+OKR Mapping
+
+8.3 Summary ↔ Diagram Integration
+
+Any summary bullet can be converted into:
+
+A mind map node
+
+A fishbone cause
+
+A decision branch
+
+Full traceability back to original audio
+
+9. Interactive Editor
+
+Drag & drop nodes
+
+Edit text
+
+Merge / split ideas
+
+Switch frameworks without reprocessing audio
+
+10. User Experience Flow (MVP)
+
+Open app
+
+Start recording or upload file
+
+Select meeting type (Strategy, Ops, Product, Retro)
+
+Processing completes
+
+App generates:
+
+Transcript
+
+Default Executive Summary
+
+Recommended diagram(s)
+
+User edits, exports, shares
+
+11. Export & Sharing
+
+Export formats:
+
+PDF
+
+PNG
+
+Slide-ready bullets
+
+Email-ready summary
+
+Shareable links
+
+Team collaboration (Phase 2)
+
+12. AI Processing Architecture (Conceptual)
+
+The system runs multiple AI passes:
+
+Transcription (literal)
+
+Semantic compression (summaries)
+
+Structural reasoning (frameworks)
+
+Visualization rendering
+
+This separation improves:
+
+Accuracy
+
+Trust
+
+Explainability
+
+13. Non-Functional Requirements
+Performance
+
+Live transcription latency < 2 seconds
+
+Summary generation < 5 seconds
+
+Diagram generation < 10 seconds
+
+Security & Privacy
+
+Encrypted storage
+
+Optional local-only mode
+
+GDPR compliant
+
+Scalability
+
+Async job queues
+
+Cloud-based AI inference
+
+Cost-aware usage limits
+
+14. Monetization Strategy
+Free Tier
+
+Limited minutes/month
+
+One summary type
+
+Basic mind maps
+
+Watermarked exports
+
+Pro Tier ($15–25/month)
+
+Unlimited recordings
+
+All summary types
+
+All frameworks
+
+Clean exports
+
+History & search
+
+Team / Enterprise
+
+Shared libraries
+
+Summary templates
+
+Admin controls
+
+Compliance features
+
+15. Strategic Expansion (Future)
+
+Decision clarity score
+
+Risk exposure score
+
+Executive brief auto-slides
+
+Knowledge graph across meetings
+
+Industry-specific framework packs
+
+16. Competitive Positioning
+Tool	Transcription	Summaries	Diagrams	Decision Logic
+Otter	Yes	Yes	No	No
+Notion AI	Partial	Yes	Manual	Weak
+Miro	No	No	Yes	No
+InsightMap AI	Yes	Yes	Yes	Strong
+17. MVP Success Metrics
+
+% of recordings converted to summaries
+
+% converted to diagrams
+
+Time saved per meeting
+
+7-day retention
+
+Export usage rate
+
+Final Strategic Positioning
+
+InsightMap AI is positioned as:
+
+A meeting intelligence platform
+
+A thinking assistant
+
+A decision memory system
+
+This makes it defensible, scalable, and valuable across industries.
